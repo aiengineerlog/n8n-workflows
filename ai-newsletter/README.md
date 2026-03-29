@@ -29,7 +29,7 @@ Schedule Trigger
       │
       ▼
  AI Research Agent  ←──── Tavily Web Search Tool
- (GPT-4.1)                 (8–10 live searches)
+ (GPT-5.1)                 (8–10 live searches)
       │
       │  outputs structured JSON
       ▼
@@ -88,7 +88,7 @@ Key output fields per insight:
 | `relevance_score` | 1–10 impact rating |
 
 #### 3.3 — Chat Model
-- Model: **GPT-4.1** (or any GPT-4-class model)
+- Model: **GPT-5.1** (or any GPT-5-class model)
 - Requires an OpenAI API key
 - Add your key under **N8n → Settings → Credentials → OpenAI API**
 
@@ -182,7 +182,7 @@ ai-pulse-newsletter/
 
 **Change the sender name** — Find `Rahul Saini` in `code/newsletter_builder.js` and replace with your name.
 
-**Change the model** — Swap GPT-4.1 for Claude Sonnet, Gemini, or any model available in N8n's AI Agent node.
+**Change the model** — Swap GPT-5.1 for Claude Sonnet, Gemini, or any model available in N8n's AI Agent node.
 
 ---
 
